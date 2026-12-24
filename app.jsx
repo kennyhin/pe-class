@@ -3,9 +3,9 @@
 
 const { useState, useEffect } = React;
 
-const API_BASE = "https://www.athleticsos.io";
+const API_BASE = "https://athleticloop.com";
 
-// Editable page copy from AthleticsOS (/api/site-content). Fetched once and shared
+// Editable page copy from AthleticLoop (/api/site-content). Fetched once and shared
 // via context; every consumer falls back to its own hardcoded text until (or if)
 // the fetch resolves, so the homepage never depends on the network to render.
 const SiteContentContext = React.createContext({});
@@ -216,7 +216,7 @@ function HeroBackground({ variant }) {
 }
 
 // ---------------------------------------------------------------------------
-// Signup form — POSTs to AthleticsOS. Always mirrors to localStorage too.
+// Signup form — POSTs to AthleticLoop. Always mirrors to localStorage too.
 // ---------------------------------------------------------------------------
 function SignupForm({ accent }) {
   const [email, setEmail] = useState("");
@@ -677,7 +677,7 @@ function Footer() {
 
 // ---------------------------------------------------------------------------
 // "What's happening" — calendar · feed · Q&A
-// Content comes from the AthleticsOS API (/api/site-posts, /api/site-events,
+// Content comes from the AthleticLoop API (/api/site-posts, /api/site-events,
 // /api/site-faq).
 // ---------------------------------------------------------------------------
 
@@ -971,7 +971,7 @@ function LoadingState({ label = "Loading..." }) {
   );
 }
 
-// Pulls posts/events/faq from AthleticsOS on mount.
+// Pulls posts/events/faq from AthleticLoop on mount.
 function useContent() {
   const [content, setContent] = useState({
     posts: [],
@@ -1571,7 +1571,7 @@ function DesktopPostModal({ onClose }) {
   );
 }
 
-// A highlighted sponsor card (created from AthleticsOS) — same feed, but a
+// A highlighted sponsor card (created from AthleticLoop) — same feed, but a
 // glowing tiered treatment instead of the normal post layout.
 function SponsorCard({ sponsor, tier }) {
   const name = String(sponsor.name || "").trim();
@@ -1958,7 +1958,7 @@ function BullsCommitmentCard() {
   );
 }
 
-// Homepage popup — built from reorderable blocks in AthleticsOS
+// Homepage popup — built from reorderable blocks in AthleticLoop
 // (/admin/website/popups) instead of hand-coded here. Pops up once per
 // browser session, per popup id, until its optional endsAt. Renders whatever
 // the currently-active popup's blocks are — could be none.

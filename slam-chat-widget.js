@@ -1,13 +1,13 @@
 // SLAM Nevada Athletics — parent chatbot widget.
 // Floating bottom-right button + expandable chat panel. Grounded on the
-// AthleticsOS knowledge base + site content via https://athleticsos.io/api/chat.
+// AthleticLoop knowledge base + site content via https://athleticloop.com/api/chat.
 // Drop this on any page with a single <script src="/slam-chat-widget.js"></script>.
 
 (function () {
   if (window.__slamChatMounted) return;
   window.__slamChatMounted = true;
 
-  var API_URL = "https://www.athleticsos.io/api/chat";
+  var API_URL = "https://athleticloop.com/api/chat";
   var LOGO = "assets/bull-only-transparent.png";
 
   var GREEN = "#1b4d20";
