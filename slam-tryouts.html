@@ -148,7 +148,7 @@
     </section>
   </main>
   <script>
-    var API_BASE = 'https://www.athleticsos.io';
+    var API_BASE = 'https://athleticloop.com';
     var SEASON_ORDER = ['fall', 'winter', 'spring'];
     var SIZES = ['YXS','YS','YM','YL','YXL','Adult XS','Adult S','Adult M','Adult L','Adult XL','Adult XXL','Adult XXXL'];
     var SPORTS = {};
@@ -354,7 +354,7 @@
     }
     function back(){ saveInputs(); if (showingOtherSeasons) { showingOtherSeasons = false; render(); return; } if (step > 0) { step--; render(); } }
     function submit(){
-      // AthleticsOS is the source of truth for the Tryout List. The old Google
+      // AthleticLoop is the source of truth for the Tryout List. The old Google
       // Apps Script endpoint only wrote to a Sheet (and used no-cors, so failures
       // still looked like success) — that is why signups stopped showing in AD Hub.
       $('nextBtn').disabled = true; $('status').textContent = 'Submitting...';
@@ -416,7 +416,7 @@
       render();
     }).catch(function(){
       $('question').textContent = 'Could not load form';
-      $('content').innerHTML = '<div class="choice closed"><b>Try again in a moment</b><span>We could not load the latest sports list from AthleticsOS.</span><small>Refresh the page</small></div>';
+      $('content').innerHTML = '<div class="choice closed"><b>Try again in a moment</b><span>We could not load the latest sports list from AthleticLoop.</span><small>Refresh the page</small></div>';
     });
   </script>
 </body>
